@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #222;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: #006400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.site-header,
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 5%;
+  border-bottom: 1px solid #ddd;
+}
+
+.site-footer {
+  border-top: 1px solid #ddd;
+  border-bottom: 0;
+  margin-top: 40px;
+}
+
+.brand {
+  color: #222;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand-mark,
+.brand-light {
+  margin-right: 6px;
+}
+
+.explore {
+  position: relative;
+}
+
+.explore-button {
+  cursor: pointer;
+}
+
+.topic-menu {
+  position: absolute;
+  z-index: 10;
+  right: 0;
+  width: 200px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  background: white;
+}
+
+.topic-menu a {
+  display: block;
+  padding: 6px;
+  text-decoration: none;
+}
+
+.page-panel {
+  padding: 40px 5%;
+}
+
+.hero-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-photo,
+.section-photo img,
+.impact-photo img,
+.forest-visual img,
+.glacier-art img {
+  width: 100%;
+}
+
+.hero-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.eyebrow,
+.card-kicker,
+.warming-number {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.primary-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 14px;
+  color: white;
+  background: #006400;
+  text-decoration: none;
+}
+
+.hero-note {
+  margin-top: 20px;
+}
+
+.section-heading {
+  margin-bottom: 24px;
+}
+
+.section-photo,
+.impact-photo,
+.forest-visual,
+.glacier-art {
+  margin: 24px 0;
+}
+
+.section-photo figcaption {
+  font-size: 13px;
+}
+
+.comparison-grid,
+.impact-layout,
+.forest-layout,
+.glacier-layout,
+.warming-grid,
+.detail-grid,
+.small-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.comparison-grid {
+  margin-bottom: 20px;
+}
+
+.warming-grid,
+.detail-grid,
+.small-facts {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.impact-layout {
+  grid-template-columns: 1fr 1fr;
+}
+
+.info-card,
+.impact-stat,
+.warming-grid article,
+.detail-grid article,
+.fact-banner {
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.impact-stat {
+  background: #eee;
+}
+
+.text-link {
+  color: #006400;
+}
+
+.fact-banner,
+.news-item,
+.copy-point,
+.glacier-points article,
+.small-facts > div {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.warming-banner {
+  margin-top: 32px;
+}
+
+.source-note,
+.news-date,
+.loading-message {
+  font-size: 13px;
+}
+
+.news-list {
+  border-top: 1px solid #ddd;
+}
+
+.news-item {
+  border-bottom: 1px solid #ddd;
+  padding: 16px 0;
+  align-items: flex-start;
+}
+
+.news-item h3 {
+  flex: 1;
+  margin: 0;
+}
+
+.news-number {
+  width: 30px;
+}
+
+.news-date {
+  width: 100px;
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .hero-panel,
+  .comparison-grid,
+  .impact-layout,
+  .forest-layout,
+  .glacier-layout,
+  .warming-grid,
+  .detail-grid,
+  .small-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header,
+  .site-footer {
+    flex-wrap: wrap;
+  }
+
+  .hero-footer {
+    grid-column: auto;
+  }
+
+  .news-item {
+    flex-wrap: wrap;
+  }
+
+  .news-date {
+    width: auto;
+  }
+}
