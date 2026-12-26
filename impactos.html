@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Aquecimento global — Terra em Foco{% endblock %}
+
+{% block content %}
+<section class="page-panel content-panel">
+  <div class="section-heading">
+    <h1 class="page-title">O planeta está aquecendo. <em>Por quê?</em></h1>
+    <p>O efeito estufa é natural e essencial à vida. O problema é o aumento rápido de gases que retêm calor na atmosfera.</p>
+  </div>
+  <div class="impact-layout">
+    <div class="impact-stat">
+      <p class="card-kicker">A CAUSA PRINCIPAL</p>
+      <h3>O efeito estufa é natural, o excesso não.</h3>
+      <p>Gases como CO₂ e metano retêm parte do calor na atmosfera, mantendo a Terra habitável. A queima de carvão, petróleo e gás, além do desmatamento e de algumas atividades agropecuárias, aumenta rapidamente esses gases e desequilibra esse processo.</p>
+      <a class="text-link" href="https://www.ipcc.ch/" target="_blank" rel="noreferrer">Explore os relatórios do IPCC <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="section-photo impact-photo">
+      <img src="{{ url_for('static', filename='img/aquecimento-global.png') }}" alt="Paisagem relacionada ao aquecimento global" loading="lazy">
+      <figcaption>A queima de combustíveis fósseis em instalações industriais libera gases de efeito estufa.</figcaption>
+    </figure>
+  </div>
+  <div class="warming-grid">
+    <article>
+      <span class="warming-number">01 / CAUSAS</span>
+      <h3>De onde vêm as emissões?</h3>
+      <p>Eletricidade e calor produzidos com combustíveis fósseis, transportes e processos industriais liberam grande parte do CO₂. O metano também vem, entre outras fontes, da produção de energia e da agropecuária.</p>
+    </article>
+    <article>
+      <span class="warming-number">02 / MUDANÇAS</span>
+      <h3>O que já está mudando?</h3>
+      <p>A média global da temperatura da superfície subiu cerca de 1,1 °C em 2011–2020 em relação a 1850–1900. O aquecimento também contribui para elevar o nível do mar e alterar os riscos de ondas de calor e chuvas intensas.</p>
+    </article>
+    <article>
+      <span class="warming-number">03 / RESPOSTAS</span>
+      <h3>O que pode ser feito?</h3>
+      <p>Reduzir emissões exige energia limpa, eficiência, proteção das florestas e transporte de baixo carbono. Preparar cidades, serviços de saúde e sistemas de água ajuda a enfrentar impactos que já são inevitáveis.</p>
+    </article>
+  </div>
+  <h2 class="content-subheading">O que muda num planeta mais quente?</h2>
+  <p class="topic-intro">O aquecimento não afeta todos os lugares do mesmo modo. Ele altera riscos e padrões, interagindo com as condições locais e com a vulnerabilidade das comunidades.</p>
+  <div class="detail-grid">
+    <article>
+      <span class="warming-number">01 / CALOR</span>
+      <h3>Ondas de calor</h3>
+      <p>O calor extremo pode elevar riscos à saúde, especialmente para pessoas idosas, trabalhadores ao ar livre e quem tem acesso limitado a locais frescos e cuidados de saúde.</p>
+    </article>
+    <article>
+      <span class="warming-number">02 / ÁGUA</span>
+      <h3>Chuvas e secas</h3>
+      <p>O ciclo da água se intensifica: algumas regiões enfrentam maior risco de chuvas intensas, enquanto outras ficam mais expostas a secas e períodos de escassez hídrica.</p>
+    </article>
+    <article>
+      <span class="warming-number">03 / OCEANOS</span>
+      <h3>Mar mais alto e quente</h3>
+      <p>O aquecimento do oceano e a adição de água do derretimento de gelo terrestre contribuem para a elevação do nível do mar, aumentando riscos em áreas costeiras.</p>
+    </article>
+  </div>
+  <h2 class="content-subheading">A resposta combina redução de emissões e preparação</h2>
+  <div class="detail-grid">
+    <article>
+      <span class="warming-number">MITIGAÇÃO</span>
+      <h3>Transformar energia e transportes</h3>
+      <p>Expandir fontes de energia de baixo carbono, usar energia com eficiência e fortalecer transporte coletivo e eletrificação ajuda a reduzir emissões, junto a mudanças industriais.</p>
+    </article>
+    <article>
+      <span class="warming-number">NATUREZA</span>
+      <h3>Proteger ecossistemas</h3>
+      <p>Evitar a perda de florestas e outros ecossistemas ricos em carbono, restaurar áreas degradadas e melhorar práticas agrícolas contribui para reduzir emissões e proteger a biodiversidade.</p>
+    </article>
+    <article>
+      <span class="warming-number">ADAPTAÇÃO</span>
+      <h3>Preparar comunidades</h3>
+      <p>Sistemas de alerta, planos para ondas de calor, infraestrutura resiliente e gestão da água podem diminuir danos. As medidas precisam considerar riscos e recursos de cada local.</p>
+    </article>
+  </div>
+  <aside class="fact-banner warming-banner">
+    <span class="fact-mark" aria-hidden="true">i</span>
+    <p>Mitigação reduz as causas do aquecimento; adaptação diminui os danos. As duas são necessárias, e seus benefícios dependem de ações coordenadas e adequadas a cada contexto.</p>
+  </aside>
+  <p class="source-note">Referências: <a href="https://www.ipcc.ch/report/ar6/syr/" target="_blank" rel="noreferrer">IPCC — Sexto Relatório de Avaliação</a> e <a href="https://climate.nasa.gov/" target="_blank" rel="noreferrer">NASA Climate</a>.</p>
+  <a class="primary-button next-page" href="{{ url_for('deforestation') }}">Próximo: Desmatamento <span aria-hidden="true">↗</span></a>
+</section>
+{% endblock %}

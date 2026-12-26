@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-panel hero-panel">
+  <div class="hero-copy">
+    <h1>O futuro do planeta também <em>passa por você.</em></h1>
+    <p class="hero-description">Um espaço para entender as mudanças que estão acontecendo na Terra — e descobrir por que cada escolha importa.</p>
+    <a class="primary-button" href="{{ url_for('climate') }}">Comece por aqui <span aria-hidden="true">↗</span></a>
+    <div class="hero-note">
+      <span class="note-line"></span>
+      <p>Conhecimento é o primeiro passo<br>para cuidar do que é de todos.</p>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <img class="hero-photo" src="{{ url_for('static', filename='img/inicio.png') }}" alt="Paisagem relacionada ao tema ambiental" fetchpriority="high">
+  </figure>
+</section>
+{% endblock %}

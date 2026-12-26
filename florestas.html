@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Desmatamento — Terra em Foco{% endblock %}
+
+{% block content %}
+<section class="page-panel content-panel">
+  <div class="section-heading">
+    <h1 class="page-title">Quando a floresta cai, <em>o clima sente.</em></h1>
+    <p>As florestas guardam carbono, abrigam biodiversidade e participam do ciclo da água. O desmatamento ameaça tudo isso.</p>
+  </div>
+  <div class="forest-layout">
+    <figure class="section-photo forest-visual">
+      <img src="{{ url_for('static', filename='img/floresta.png') }}" alt="Paisagem relacionada às florestas" loading="lazy">
+      <figcaption>Floresta em pé, futuro vivo.</figcaption>
+    </figure>
+    <div class="forest-copy">
+      <div class="copy-point"><span>01</span><div><h3>Carbono armazenado</h3><p>Árvores e solos guardam carbono. Quando a vegetação é removida ou queimada, parte dele volta à atmosfera.</p></div></div>
+      <div class="copy-point"><span>02</span><div><h3>Água em movimento</h3><p>As florestas ajudam a devolver umidade ao ar e influenciam as chuvas em regiões distantes.</p></div></div>
+      <div class="copy-point"><span>03</span><div><h3>Vida ameaçada</h3><p>A perda de habitat reduz a biodiversidade e afeta comunidades que dependem da floresta.</p></div></div>
+    </div>
+  </div>
+  <h2 class="content-subheading">Por que o desmatamento acontece?</h2>
+  <div class="detail-grid">
+    <article>
+      <span class="warming-number">PRESSÕES</span>
+      <h3>Uso e ocupação da terra</h3>
+      <p>A abertura de áreas para agricultura, pecuária, mineração, infraestrutura ou ocupação irregular pode remover a vegetação nativa. As causas variam conforme a região e podem se sobrepor.</p>
+    </article>
+    <article>
+      <span class="warming-number">EFEITOS</span>
+      <h3>Além das emissões</h3>
+      <p>A perda e a fragmentação de habitats afetam espécies e podem alterar o ciclo da água. A fumaça de queimadas prejudica a qualidade do ar, e a degradação pode comprometer os meios de vida locais.</p>
+    </article>
+    <article>
+      <span class="warming-number">RESPOSTAS</span>
+      <h3>Prevenir e restaurar</h3>
+      <p>Monitoramento, aplicação da legislação, proteção de territórios e cadeias produtivas responsáveis ajudam a conter a perda florestal. Restaurar áreas degradadas pode recuperar funções ecológicas ao longo do tempo.</p>
+    </article>
+  </div>
+  <aside class="fact-banner">
+    <span class="fact-mark" aria-hidden="true">i</span>
+    <p>Desmatamento é a remoção da cobertura florestal; degradação é a perda de qualidade da floresta que permanece. Monitorar os dois fenômenos ajuda a entender melhor a situação.</p>
+  </aside>
+  <p class="source-note">Saiba mais: <a href="https://www.gov.br/inpe/pt-br" target="_blank" rel="noreferrer">INPE — monitoramento por satélite</a> e <a href="https://www.fao.org/forest-resources-assessment/en/" target="_blank" rel="noreferrer">FAO — Avaliação dos Recursos Florestais Mundiais</a>.</p>
+  <a class="primary-button next-page" href="{{ url_for('news_page') }}">Próximo: Notícias <span aria-hidden="true">↗</span></a>
+</section>
+{% endblock %}

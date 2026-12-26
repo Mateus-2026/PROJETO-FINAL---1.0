@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Clima — Terra em Foco{% endblock %}
+
+{% block content %}
+<section class="page-panel content-panel">
+  <div class="section-heading">
+    <h1 class="page-title">Clima não é a mesma coisa que <em>tempo.</em></h1>
+    <p>O tempo muda de um dia para o outro. O clima é o padrão dessas condições observado por décadas.</p>
+  </div>
+  <figure class="section-photo climate-photo">
+    <img src="{{ url_for('static', filename='img/clima.png') }}" alt="Paisagem relacionada ao clima" loading="lazy">
+    <figcaption>O tempo descreve as condições atmosféricas de agora; o clima revela os padrões ao longo de muitos anos.</figcaption>
+  </figure>
+  <div class="comparison-grid">
+    <article class="info-card weather-card">
+      <span class="card-icon" aria-hidden="true">◌</span>
+      <p class="card-kicker">NO DIA A DIA</p>
+      <h3>Tempo</h3>
+      <p>É o estado momentâneo da atmosfera: chuva, sol, vento e temperatura em um lugar e horário específicos.</p>
+      <span class="card-example">“Hoje choveu em São Paulo.”</span>
+    </article>
+    <article class="info-card climate-card">
+      <span class="card-icon" aria-hidden="true">◉</span>
+      <p class="card-kicker">AO LONGO DOS ANOS</p>
+      <h3>Clima</h3>
+      <p>É o conjunto de padrões atmosféricos de uma região, calculados a partir de observações de longo prazo.</p>
+      <span class="card-example">“O semiárido tem períodos de seca.”</span>
+    </article>
+  </div>
+  <h2 class="content-subheading">O que influencia o clima de cada região?</h2>
+  <p class="topic-intro">O clima resulta da interação entre atmosfera, oceanos, superfície terrestre, gelo e seres vivos. Por isso, lugares próximos podem ter condições bem diferentes.</p>
+  <div class="detail-grid">
+    <article>
+      <span class="warming-number">01 / LOCALIZAÇÃO</span>
+      <h3>Latitude e altitude</h3>
+      <p>A latitude influencia a quantidade de energia solar recebida. Em geral, a temperatura também diminui com a altitude, enquanto montanhas podem bloquear ou desviar ventos úmidos.</p>
+    </article>
+    <article>
+      <span class="warming-number">02 / OCEANOS</span>
+      <h3>Mar e correntes</h3>
+      <p>A água aquece e esfria mais lentamente que a terra. Correntes oceânicas transportam calor, e a proximidade do mar pode moderar as variações de temperatura de uma região.</p>
+    </article>
+    <article>
+      <span class="warming-number">03 / SUPERFÍCIE</span>
+      <h3>Vegetação e relevo</h3>
+      <p>Florestas, áreas urbanas, desertos e corpos d’água absorvem e devolvem energia e umidade de formas diferentes. Isso influencia temperaturas, ventos e chuvas locais.</p>
+    </article>
+  </div>
+  <h2 class="content-subheading">Como identificar uma mudança climática?</h2>
+  <p class="topic-intro">Uma estação fora do padrão ou um dia muito quente não define uma mudança climática. Cientistas comparam observações acumuladas por longos períodos, como temperatura, precipitação, nível do mar e extensão do gelo.</p>
+  <aside class="fact-banner">
+    <span class="fact-mark" aria-hidden="true">i</span>
+    <p>Uma onda de frio não contradiz o aquecimento global. O tempo varia naturalmente; a mudança climática é observada nas tendências de longo prazo.</p>
+  </aside>
+  <p class="source-note">Referências: <a href="https://wmo.int/topics/climate" target="_blank" rel="noreferrer">Organização Meteorológica Mundial (OMM)</a> e <a href="https://www.ipcc.ch/report/ar6/syr/" target="_blank" rel="noreferrer">IPCC</a>.</p>
+  <a class="primary-button next-page" href="{{ url_for('global_warming') }}">Próximo: Aquecimento global <span aria-hidden="true">↗</span></a>
+</section>
+{% endblock %}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entenda o clima, o aquecimento global e o desmatamento.">
+  <title>{% block title %}Terra em Foco — clima, ciência e futuro{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ url_for('home') }}" aria-label="Terra em Foco — início">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span>Terra em <span class="brand-light">Foco</span></span>
+    </a>
+    <details class="explore">
+      <summary class="explore-button">Explorar temas <span class="chevron" aria-hidden="true">⌄</span></summary>
+      <nav class="topic-menu" aria-label="Navegação principal">
+        <a href="{{ url_for('home') }}" {% if active_tab == 'inicio' %}aria-current="page"{% endif %}>Início</a>
+        <a href="{{ url_for('climate') }}" {% if active_tab == 'clima' %}aria-current="page"{% endif %}>Clima</a>
+        <a href="{{ url_for('global_warming') }}" {% if active_tab == 'impactos' %}aria-current="page"{% endif %}>Aquecimento global</a>
+        <a href="{{ url_for('deforestation') }}" {% if active_tab == 'florestas' %}aria-current="page"{% endif %}>Desmatamento</a>
+        <a href="{{ url_for('news_page') }}" {% if active_tab == 'noticias' %}aria-current="page"{% endif %}>Notícias</a>
+      </nav>
+    </details>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="{{ url_for('home') }}"><span class="brand-mark" aria-hidden="true">T</span><span>Terra em <span class="brand-light">Foco</span></span></a>
+    <p>Informação para cuidar do nosso lugar no universo.</p>
+    <span>FEITO PARA OLHAR MAIS DE PERTO <span aria-hidden="true">✽</span></span>
+  </footer>
+</body>
+</html>

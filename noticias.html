@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Notícias — Terra em Foco{% endblock %}
+
+{% block content %}
+<section class="page-panel content-panel news-panel">
+  <div class="section-heading news-heading">
+    <h1 class="page-title">Notícias para acompanhar <em>as mudanças.</em></h1>
+    <p>Manchetes recentes sobre a crise climática, carregadas pelo servidor a partir de uma fonte jornalística externa.</p>
+  </div>
+  <figure class="section-photo news-photo">
+    <img src="{{ url_for('static', filename='img/noticias.png') }}" alt="Paisagem relacionada às notícias ambientais" loading="lazy">
+    <figcaption>As mudanças climáticas afetam paisagens, ecossistemas e comunidades.</figcaption>
+  </figure>
+  <div class="news-list">
+    {% if news_error %}
+      <p class="loading-message">{{ news_error }}</p>
+    {% elif news %}
+      {% for article in news %}
+        <article class="news-item">
+          <span class="news-number">{{ "%02d"|format(loop.index) }}</span>
+          <h3><a href="{{ article.url }}" target="_blank" rel="noreferrer">{{ article.title }}</a></h3>
+          <p class="news-date">{{ article.date }}</p>
+        </article>
+      {% endfor %}
+    {% else %}
+      <p class="loading-message">Nenhuma notícia foi encontrada na fonte agora.</p>
+    {% endif %}
+  </div>
+  <p class="source-note">Manchetes via <a href="https://www.theguardian.com/environment/climate-crisis" target="_blank" rel="noreferrer">The Guardian — Climate crisis</a>. O conteúdo original pertence aos seus respectivos autores.</p>
+</section>
+{% endblock %}
